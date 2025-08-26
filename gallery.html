@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background-color: #f5f5f5;
+    }
+    h1 {
+      background-color: #039380;
+      color: white;
+      padding: 15px;
+      margin: 0;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      gap: 15px;
+    }
+    .gallery img {
+      width: 430px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>University Gallery</h1>
+
+  <div class="gallery">
+    <img src="main_building.jpg" alt="Campus Photo 1">
+    <img src="img1.jfif" alt="Campus Photo 2">
+    <img src="img2.jfif" alt="Campus Photo 3">
+    <img src="img3.jfif" alt="Event Photo 1">
+    <img src="img4.jfif" alt="Event Photo 2">
+    <img src="img5.jfif" alt="Event Photo 3">
+  </div>
+
+</body>
+</html>
